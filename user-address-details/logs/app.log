@@ -1,0 +1,32 @@
+2026-05-21 14:27:29 User ID 12And Name Priyanka Sharma created
+2026-05-21 14:47:30 User ID 15 And Name Priyanka1 Sharma created
+2026-05-21 16:02:32 Address not found
+2026-05-21 16:03:08 Address not found
+2026-05-21 16:08:34 API Key missing in the header or mismatched
+2026-05-21 16:41:29 API Key missing in the header or mismatched
+2026-05-21 16:41:54 API Key missing in the header or mismatched
+2026-05-21 17:21:48 SQLSTATE[HY093]: Invalid parameter number: :userId
+2026-05-21 17:23:00 SQLSTATE[HY093]: Invalid parameter number: :userId
+2026-05-21 17:23:21 SQLSTATE[HY093]: Invalid parameter number: :userId
+2026-05-21 17:23:46 SQLSTATE[HY093]: Invalid parameter number: :userId
+2026-05-21 17:24:30 SQLSTATE[HY093]: Invalid parameter number: :userId
+2026-05-21 17:30:52 SQLSTATE[HY093]: Invalid parameter number: :userId
+2026-05-21 17:30:59 SQLSTATE[HY093]: Invalid parameter number: :userId
+2026-05-21 17:32:06 SQLSTATE[42601]: Syntax error: 7 ERROR:  syntax error at or near "$1"
+LINE 1: ...resses a LEFT JOIN users u ON a.user_id=u.idLIMIT $1 OFFSET ...
+                                                             ^
+2026-05-21 17:33:44 SQLSTATE[42601]: Syntax error: 7 ERROR:  syntax error at or near "$1"
+LINE 1: ...resses a LEFT JOIN users u ON a.user_id=u.idLIMIT $1 OFFSET ...
+                                                             ^
+2026-05-21 17:34:09 SQLSTATE[42601]: Syntax error: 7 ERROR:  syntax error at or near "$1"
+LINE 1: ...resses a LEFT JOIN users u ON a.user_id=u.idLIMIT $1 OFFSET ...
+                                                             ^
+2026-05-21 17:37:24 SQLSTATE[42601]: Syntax error: 7 ERROR:  syntax error at or near "$1"
+LINE 1: ...resses a LEFT JOIN users u ON a.user_id=u.idLIMIT $1 OFFSET ...
+                                                             ^
+2026-05-21 17:39:32 SQLSTATE[22P02]: Invalid text representation: 7 ERROR:  invalid input syntax for type integer: "1page=1"
+CONTEXT:  unnamed portal parameter $1 = '...'
+2026-05-21 17:45:25 SQLSTATE[HY093]: Invalid parameter number: :userId
+2026-05-21 17:47:31 SQLSTATE[42601]: Syntax error: 7 ERROR:  syntax error at or near "a"
+LINE 1: ...resses a LEFT JOIN users u ON a.user_id=u.idWHERE a.user_id=...
+                                                             ^
